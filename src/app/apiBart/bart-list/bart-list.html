@@ -1,1 +1,22 @@
-<p>bart-list works!</p>
+<div class="bart-bg">
+<div class="container mt-4">
+    <div class="row">
+        @for (bart of results; track bart.id) {
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card shadow-sm border-0 bart-card" (click)="navigateToDetail(bart.id)">
+            <div class="card-body d-flex align-items-center">
+            <img class="rounded-circle bart-img me-3" src="https://cdn.thesimpsonsapi.com/500{{ bart.portrait_path }}"/>
+            <div class="flex-grow-1">
+                <h5 class="card-title fw-bold">{{ bart.name }}</h5>
+                <p class="card-text text-muted mb-1">
+                    {{ bart.gender }}
+                </p>
+            </div>
+
+            </div>
+        </div>
+        </div>
+    }
+    </div>
+    </div>
+</div>

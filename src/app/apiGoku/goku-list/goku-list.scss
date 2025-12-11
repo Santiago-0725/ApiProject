@@ -1,0 +1,60 @@
+.goku-bg {
+  background: url("https://e.rpp-noticias.io/large/2022/03/31/382838_1240047.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.db-card {
+  position: relative;
+  background: rgba(0, 0, 0, 0.70);
+  border-radius: 18px;
+  overflow: hidden;
+  padding-bottom: 15px;
+  cursor: pointer;
+  border: 2px solid #ff9800;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 152, 0, 0.8);
+  }
+}
+
+.db-img img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  border-bottom: 2px solid #ff9800;
+}
+
+.db-body {
+  padding: 15px;
+
+  h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    color: #ffeb3b;
+    text-shadow: 0 0 6px rgba(255, 152, 0, 0.8);
+  }
+
+  .gender {
+    text-align: center;
+    font-size: 1rem;
+    color: #fff;
+    opacity: 0.8;
+  }
+}
+
+.db-id {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff9800;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: black;
+  box-shadow: 0 0 8px rgba(255, 152, 0, 0.9);
+}

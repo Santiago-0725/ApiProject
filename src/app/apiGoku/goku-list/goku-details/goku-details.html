@@ -1,1 +1,35 @@
-<p>goku-details works!</p>
+<div class="container py-5 d-flex justify-content-center">
+
+  <div class="card mb-3 shadow-lg" style="max-width: 900px; border: 3px solid #ff9800;">
+    <div class="row g-0">
+
+      <div class="col-md-4 d-flex align-items-center">
+        <img [src]="character.image"
+             class="img-fluid rounded-start"
+             [alt]="character.name" />
+      </div>
+
+      <div class="col-md-8">
+        <div class="card-body">
+
+        
+
+          <ul class="list-unstyled mt-3">
+            <h2 class="card-title fw-bold text-danger">{{ character.name }}</h2>
+            
+            <li><strong>ID:</strong> {{ character.id }}</li>
+            <li><strong>Raza:</strong> {{ character.race }}</li>
+            <li><strong>Ki:</strong> {{ character.ki }}</li>
+            <li><strong>Máximo Ki:</strong> {{ character.maxKi }}</li>
+            <li><strong>Descripción:</strong> {{ character.description }}</li>
+            <li><strong>Afiliación:</strong> {{ character.afilliation }}</li>
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+

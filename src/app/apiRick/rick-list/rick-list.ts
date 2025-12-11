@@ -1,20 +1,33 @@
 import { Component, OnInit } from '@angular/core';
 import { RickService } from '../../service/rick/rick-service';
+import { RickResults } from '../../models/apiRickListModel';
+import { Router, RouterModule } from '@angular/router';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-rick-list',
+  standalone: true,
   templateUrl: './rick-list.html',
-  styleUrls: ['./rick-list.scss']
+  styleUrl: './rick-list.scss',
+  imports: [CommonModule, RouterModule]
 })
 export class RickList implements OnInit {
 
-  characters: any[] = [];
+protected results: RickResults[] = [];
 
-  constructor(private _RickService: RickService) {}
+
+  constructor(private rickService: RickService, private _router: Router) {}
 
   ngOnInit(): void {
-    this._RickService.getCharacters().subscribe((resp: any) => {
-      this.characters = resp.results;
+    this.rickService.getCharacters().subscribe(ApiRickListModel => {
+      this.results = ApiRickListModel.results;
+      console.log(ApiRickListModel);
+
     });
   }
+
+   navigateToDetail(id: number) {
+    this._router.navigate(['/rickDetail', id]);
+  }
+
 }

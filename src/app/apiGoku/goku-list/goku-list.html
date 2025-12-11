@@ -1,1 +1,21 @@
-<p>goku-list works!</p>
+<div class="container">
+<div class="row">
+@for (goku of results; track goku.id) {
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+    <div class="db-card" (click)="navigateToDetail(goku.id)">
+
+      <div class="db-img">
+        <img [src]="goku.image" [alt]="goku.name">
+      </div>
+
+      <div class="db-body">
+        <h3>{{ goku.name }}</h3>
+        <p class="gender">{{ goku.gender }}</p>
+      </div>
+
+      <span class="db-id">#{{ goku.id }}</span>
+    </div>
+  </div>
+}
+</div>
+</div>

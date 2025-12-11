@@ -1,0 +1,53 @@
+.character-card {
+  max-width: 850px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 4px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: border-box;
+  background-image: linear-gradient(#222, #222), 
+                    linear-gradient(45deg, #4caf50, #00c853);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.image-container {
+  flex: 1;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.character-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-container {
+  flex: 1.3;
+  padding: 30px;
+  color: white;
+}
+
+.character-name {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #69f0ae;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.character-info li {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.character-info strong {
+  color: #00e676;
+}

@@ -1,1 +1,29 @@
-<p>rick-details works!</p>
+<div class="container py-5 d-flex justify-content-center">
+
+  <div class="card character-card shadow-lg">
+    <div class="image-container">
+      <img
+        [src]="character?.image"
+        [alt]="character?.name"
+        class="character-image"
+      />
+    </div>
+
+    <div class="info-container">
+
+      <h2 class="character-name">{{ character?.name }}</h2>
+
+      <ul class="character-info list-unstyled">
+        <li><strong>ID:</strong> {{ character?.id }}</li>
+        <li><strong>Estado:</strong> {{ character?.status }}</li>
+        <li><strong>Especie:</strong> {{ character?.species }}</li>
+        <li><strong>Género:</strong> {{ character?.gender }}</li>
+        <li><strong>Origen:</strong> {{ character?.origin?.name }}</li>
+        <li><strong>Ubicación:</strong> {{ character?.location?.name }}</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</div>
